@@ -1,5 +1,8 @@
 # [Home](https://github.com/GSSecurity/steganography/wiki)
+## 1. Intro
+- [Test](https://github.com/GSSecurity/steganography/wiki/Test)
+- [Analyze](https://github.com/GSSecurity/steganography/wiki/Analyze)
 
+## 2. Contents
 
-- [Testing Sample Code](https://github.com/GSSecurity/steganography/wiki/Testing-Sample-Code)
-- [Analyze Source Code](https://github.com/GSSecurity/steganography/wiki/Analyze-Source-Code)
+## 3. Outro
