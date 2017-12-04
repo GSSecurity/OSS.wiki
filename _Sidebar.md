@@ -8,6 +8,7 @@
 - [To Do](https://github.com/GSSecurity/OSS/wiki/To-Do)
 - [Role Sharing](https://github.com/GSSecurity/OSS/wiki/Role-Sharing)
 - [Progress](https://github.com/GSSecurity/OSS/wiki/Progress)
+- [Function](https://github.com/GSSecurity/OSS/wiki/Function)
 
 ## 3. Outro
 - [Results](https://github.com/GSSecurity/OSS/wiki/Results)
