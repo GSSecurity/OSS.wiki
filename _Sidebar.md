@@ -1,4 +1,4 @@
-# [Home](https://github.com/GSSecurity/steganography/wiki/Home)
+# [Home](https://github.com/GSSecurity/steganography/wiki)
 
 
 - [Testing Sample Code](https://github.com/GSSecurity/steganography/wiki/Testing-Sample-Code)
