@@ -4,7 +4,7 @@
 - [Analyze](https://github.com/GSSecurity/OSS/wiki/Analyze)
 
 ## 2. Contents
-- [To-Do](https://github.com/GSSecurity/OSS/wiki/To-Do)
+- [To Do](https://github.com/GSSecurity/OSS/wiki/To-Do)
 - [Progress](https://github.com/GSSecurity/OSS/wiki/Progress)
 
 ## 3. Outro
