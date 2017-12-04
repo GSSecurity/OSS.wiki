@@ -4,7 +4,7 @@
 
 - Original: https://github.com/subc/steganography
 
-- Current : https://github.com/GSSecurity/steganography
+- Current : https://github.com/GSSecurity/OSS
 
 ## Class
 
