@@ -6,6 +6,7 @@
 
 ## 2. Contents
 - [To Do](https://github.com/GSSecurity/OSS/wiki/To-Do)
+- [Role Sharing](https://github.com/GSSecurity/OSS/wiki/Role-Sharing)
 - [Progress](https://github.com/GSSecurity/OSS/wiki/Progress)
 
 ## 3. Outro
