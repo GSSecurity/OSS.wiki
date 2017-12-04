@@ -251,5 +251,3 @@ def read_text(path):
     return to_str(''.join([hex(_)[-1:] for _ in result])) 
 
 ```
-
-이미지 width, height 를 구해서 (y,x) 형식으로 픽셀 하나하나를 수정된 픽셀인지 확인.
