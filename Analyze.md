@@ -1,4 +1,4 @@
-
+```pyhton
 - SECTOR 1 : MAIN
 
 main
@@ -246,3 +246,4 @@ def read_text(path):
                 counter = 0
     return to_str(''.join([hex(_)[-1:] for _ in result])) 
 
+```
