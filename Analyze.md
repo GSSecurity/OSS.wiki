@@ -244,7 +244,7 @@ def read_text(path):
         for x in range(img.size[0]):
             r, g, b = img.getpixel((x, y)) 
             if is_modify_pixel(r, g, b): // 수정된 픽셀인지 확인 
-                result.append(counter) //카운터 값 저장 후 1씩 증가
+                result.append(counter) 
             counter += 1
             if counter == 16:
                 counter = 0
