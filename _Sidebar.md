@@ -1,7 +1,7 @@
-# [Home](https://github.com/GSSecurity/steganography/wiki)
+# [Home](https://github.com/GSSecurity/OSS/wiki)
 ## 1. Intro
-- [Test](https://github.com/GSSecurity/steganography/wiki/Test)
-- [Analyze](https://github.com/GSSecurity/steganography/wiki/Analyze)
+- [Test](https://github.com/GSSecurity/OSS/wiki/Test)
+- [Analyze](https://github.com/GSSecurity/OSS/wiki/Analyze)
 
 ## 2. Contents
 
