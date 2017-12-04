@@ -153,8 +153,8 @@ def is_modify_pixel(r, g, b):
     :param g: int
     :param b: int
     :return: bool           // 255 = 8 * 31 + 7
-    """
-    return r % DIST == g % DIST == b % DIST == 1   //DIST DEFINE 값 8
+    """                                          //DIST DEFINE = 8 
+    return r % DIST == g % DIST == b % DIST == 1 //수정된 파일은 나머지 값이 무조건 1이 나옴
 
 
 def _modify(i):
