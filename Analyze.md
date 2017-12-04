@@ -226,6 +226,9 @@ def to_str(s):
 - SECTOR 6 : READ TEXT
 
 
+width, height에 대한 for문 for 문을 돌면서 카운트값이 0 ~ 15까지 돌음. 16픽셀이 half byte를 표현 (0x0~0xF). 16픽셀중 한놈만 수정된놈.같은 height의 이미지 한줄을 다 읽으면서 값을 half byte 를 계속 저장함. 한줄을 다 읽으면 result를 strjoin 해서 hexstring 으로 만들고, 그것을 to_str 을 이용해 실제 텍스트로 변환함.
+수정된 픽셀이면 result 에 현재 카운터값을 을 저장.
+
 read_text / class
 
 def read_text(path):
@@ -239,8 +242,8 @@ def read_text(path):
     result = []
     for y in range(img.size[1]):
         for x in range(img.size[0]):
-            r, g, b = img.getpixel((x, y))
-            if is_modify_pixel(r, g, b): // DIST의 값이 8인데 r, g, b % DIST 을 실행하여 값이 같은지 확인 
+            r, g, b = img.getpixel((x, y)) 
+            if is_modify_pixel(r, g, b): // 수정된 픽셀인지 확인 
                 result.append(counter) //카운터 값 저장 후 1씩 증가
             counter += 1
             if counter == 16:
@@ -248,3 +251,5 @@ def read_text(path):
     return to_str(''.join([hex(_)[-1:] for _ in result])) 
 
 ```
+
+이미지 width, height 를 구해서 (y,x) 형식으로 픽셀 하나하나를 수정된 픽셀인지 확인.
