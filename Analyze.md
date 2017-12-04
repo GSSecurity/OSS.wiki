@@ -227,7 +227,7 @@ def to_str(s):
 
 
 width, height에 대한 for문 for 문을 돌면서 카운트값이 0 ~ 15까지 돌음. 16픽셀이 half byte를 표현 (0x0~0xF). 16픽셀중 한놈만 수정된놈.같은 height의 이미지 한줄을 다 읽으면서 값을 half byte 를 계속 저장함. 한줄을 다 읽으면 result를 strjoin 해서 hexstring 으로 만들고, 그것을 to_str 을 이용해 실제 텍스트로 변환함.
-수정된 픽셀이면 result 에 현재 카운터값을 을 저장.
+수정된 픽셀이면 result 에 현재 카운터값을 저장.
 
 read_text / class
 
