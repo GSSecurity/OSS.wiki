@@ -1,6 +1,6 @@
 # [Home](https://github.com/GSSecurity/OSS/wiki)
 ## 1. Intro
-- [Workflow] (https://github.com/GSSecurity/OSS/wiki/Workflow)
+- [Workflow](https://github.com/GSSecurity/OSS/wiki/Workflow)
 - [Test](https://github.com/GSSecurity/OSS/wiki/Test)
 - [Analyze](https://github.com/GSSecurity/OSS/wiki/Analyze)
 
