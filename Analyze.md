@@ -19,16 +19,16 @@ DIST = 8
 
 # Main program
 def main():
-    if len(sys.argv) == 5 and sys.argv[1] == '-e':   //인코딩 옵션 값 -e 확인 
+    if len(sys.argv) == 5 and sys.argv[1] == '-e':   
         # encode
         print("Start Encode")    
-        input_image_path = sys.argv[2]               //인코딩할 그림파일
-        output_image_path = sys.argv[3]              //결과 그림파일
-        text = sys.argv[4]                           //스테가노 작업할 메시지
-        Steganography.encode(input_image_path, output_image_path, text) //클래스 normalize, hide_text 수행
+        input_image_path = sys.argv[2]               
+        output_image_path = sys.argv[3]             
+        text = sys.argv[4]                           
+        Steganography.encode(input_image_path, output_image_path, text)
         print("Finish:{}".format(output_image_path))
         return
-    if len(sys.argv) == 3 and sys.argv[1] == '-d': //디코딩 옵션 값 -d 확인
+    if len(sys.argv) == 3 and sys.argv[1] == '-d':
         # decode
         input_image_path = sys.argv[2]
         print(Steganography.decode(input_image_path))
@@ -54,9 +54,13 @@ if __name__ == "__main__":
 ```
 
 
-```python
+
 - SECTOR 2 : CLASS
 
+encode : normalize, hide_text, read_text 순차적 호출
+decode : read_text 호출
+
+```python
 class Steganography(object):
     @classmethod
     def encode(cls, input_image_path, output_image_path, encode_text):
@@ -81,11 +85,11 @@ class Steganography(object):
 
 
 
-
+```
 
 - SECTOR 3 : NORMALIZE
 
-normalize
+```python
 
 def normalize_pixel(r, g, b):
     """
