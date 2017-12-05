@@ -102,7 +102,7 @@ def normalize_pixel(r, g, b):
     :param b: int
     :return: (int, int, int)
     """
-    if is_modify_pixel(r, g, b):     //  
+    if is_modify_pixel(r, g, b):     
         seed = random.randint(1, 3)  
         if seed == 1:
             r = _normalize(r)
@@ -150,10 +150,12 @@ def normalize(path, output):
 
 - SECTOR 4 : MODIFY
 
+RGB 형태로 매핑 수행
+
 ```python
 modify
 
-def modify_pixel(r, g, b): // rgb 형태로 매핑하는 과정을 수행
+def modify_pixel(r, g, b): 
     """
     pixel color modify
     :param r: int
@@ -165,16 +167,22 @@ def modify_pixel(r, g, b): // rgb 형태로 매핑하는 과정을 수행
 ```
 ```python
 
+핵심은 이부분, (r%DIST) == (g%DIST) == (b%DIST) == 1.
+r채널 모듈러 8, g채널 모듈러 8, b채널 모듈러8 한 값이 모두 1이어야 True.
+즉, 수정된 픽셀은 모두 8로 나눴을 때 나머지가 1인 특징이있음.
+
 def is_modify_pixel(r, g, b):
     """
     :param r: int
     :param g: int
     :param b: int
-    :return: bool           // 255 = 8 * 31 + 7
-    """                                          //DIST DEFINE = 8 
-    return r % DIST == g % DIST == b % DIST == 1 //수정된 파일은 나머지 값이 무조건 1이 나옴
+    :return: bool           
+    """                                           
+    return r % DIST == g % DIST == b % DIST == 1
 
 ```
+
+128의 기준으로 i % DIST(==8)을 수행하여 나머지가 1일 경우에 +또는 -1을 해줌
 
 ```python
 def _modify(i):
