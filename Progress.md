@@ -4,7 +4,7 @@
 
 - [x] 지원하지 않는 확장자 예외 처리
 
-- [x] 문자열 암호화(sha256)
+- [x] Secret Key 암호화(sha256)
 
 - [x] Secret Key 구현
 
