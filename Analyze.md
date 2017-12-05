@@ -34,8 +34,11 @@ def main():
         print(Steganography.decode(input_image_path))
         return
     print_help_text()
+```
 
+사용법을 출력해주는 함수
 
+```python
 def print_help_text():
     print("ERROR: not steganography command")
     print("--------------------------------")
