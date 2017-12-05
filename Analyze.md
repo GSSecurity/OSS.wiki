@@ -70,9 +70,9 @@ class Steganography(object):
         :param output_image_path: str
         :param encode_text: str
         """
-        normalize(input_image_path, output_image_path)  // normalize 실행 
-        hide_text(output_image_path, encode_text)      // 픽셀의 매핑작업 수행
-        assert read_text(output_image_path) == encode_text, read_text(output_image_path) //문자열 확인 부분
+        normalize(input_image_path, output_image_path)  
+        hide_text(output_image_path, encode_text)     
+        assert read_text(output_image_path) == encode_text, read_text(output_image_path) 
 
     @classmethod
     def decode(cls, image_path):
