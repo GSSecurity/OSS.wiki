@@ -1,6 +1,4 @@
-
-
-- SECTOR 1 : MAIN
+# SECTOR 1 : MAIN
 
 옵션값이 -e면 class의 encode를 실행
 옵션값이 -d면 class의 decode를 실행
@@ -53,9 +51,7 @@ if __name__ == "__main__":
     main()
 ```
 
-
-
-- SECTOR 2 : CLASS
+# SECTOR 2 : CLASS
 
 encode : normalize, hide_text, read_text 순차적 호출
 decode : read_text 호출
@@ -87,7 +83,7 @@ class Steganography(object):
 
 ```
 
-- SECTOR 3 : NORMALIZE
+# SECTOR 3 : NORMALIZE
 
 modify_pixel 함수를 거쳐서 DIST의 값이 8인데 r, g, b % DIST 을 실행하여 값이 같은지 확인후,
 픽셀의 값이 128보다 크면 -1, 작으면 +1한 값을 리턴
@@ -148,7 +144,7 @@ def normalize(path, output):
 ```
 
 
-- SECTOR 4 : MODIFY
+# SECTOR 4 : MODIFY
 
 RGB 형태로 매핑 수행
 
@@ -205,7 +201,7 @@ def _modify(i):
 
 
 
-- SECTOR 5 : HIDE TEXT
+# SECTOR 5 : HIDE TEXT
 
 16진수 형태로 변환된 값을 RGB 형태로 매핑과정을 거쳐 변환할 파일에 저장
 
@@ -251,10 +247,7 @@ def to_str(s):
 ```
 
 
-
-
-
-- SECTOR 6 : READ TEXT
+# SECTOR 6 : READ TEXT
 
 
 width, height에 대한 for문 for 문을 돌면서 카운트값이 0 ~ 15까지 돌음. 16픽셀이 half byte를 표현 (0x0~0xF). 16픽셀중 한놈만 수정된놈.같은 height의 이미지 한줄을 다 읽으면서 값을 half byte 를 계속 저장함. 한줄을 다 읽으면 result를 strjoin 해서 hexstring 으로 만들고, 그것을 to_str 을 이용해 실제 텍스트로 변환함.
