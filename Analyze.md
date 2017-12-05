@@ -89,6 +89,9 @@ class Steganography(object):
 
 - SECTOR 3 : NORMALIZE
 
+modify_pixel 함수를 거쳐서 DIST의 값이 8인데 r, g, b % DIST 을 실행하여 값이 같은지 확인후,
+픽셀의 값이 128보다 크면 -1, 작으면 +1한 값을 리턴
+
 ```python
 
 def normalize_pixel(r, g, b):
@@ -99,7 +102,7 @@ def normalize_pixel(r, g, b):
     :param b: int
     :return: (int, int, int)
     """
-    if is_modify_pixel(r, g, b):     // DIST의 값이 8인데 r, g, b % DIST 을 실행하여 값이 같은지 확인 
+    if is_modify_pixel(r, g, b):     //  
         seed = random.randint(1, 3)  
         if seed == 1:
             r = _normalize(r)
@@ -110,31 +113,37 @@ def normalize_pixel(r, g, b):
     return r, g, b
 
 
-    def _normalize(i): // 픽셀의 값이 128보다 크면 -1, 작으면 +1한 값을 리턴
+    def _normalize(i): 
     if i >= 128:
         i -= 1
     else:
         i += 1
     return i
 
+```
 
-def normalize(path, output): // 인자값으로 원본 파일, 변환될 파일
+인자값으로 원본 파일과 변환될 파일을 받는데, 원본 이미지 파일의 크기를 토대로 새로운 이미지 파일을 생성 후 for 문을 돌며 RGB 정보를 추출하여 normalize_pixel 을 실행 후, 픽셀의 내용을 새로운 이미지 파일에 저장 후 .png로 확장자 설정
+
+
+```python
+
+def normalize(path, output): 
     """
     normalize image
     :param path: str
     :param output: str
     """
-    img = Image.open(path) // 원본 이미지 파일 열기
-    img = img.convert('RGB') // RGB로 변환
-    size = img.size.     // img의 크기를 size 변수에 저장
-    new_img = Image.new('RGB', size)         // 변환될 파일을 원본의 크기와 똑같이 생성
+    img = Image.open(path) 
+    img = img.convert('RGB') 
+    size = img.size.     
+    new_img = Image.new('RGB', size)        
 
     for y in range(img.size[1]):              
-        for x in range(img.size[0]):   // 가로 세로를 for 문
-            r, g, b = img.getpixel((x, y)).   // 픽셀의 RGB 정보를 추출해서 저장
-            _r, _g, _b = normalize_pixel(r, g, b) // normalize_pixel 호출
-            new_img.putpixel((x, y), (_r, _g, _b)) // 픽셀의 내용 저장
-    new_img.save(output, "PNG", optimize=True) // 변환될 파일을 png 파일로 저장 
+        for x in range(img.size[0]):   
+            r, g, b = img.getpixel((x, y)).   
+            _r, _g, _b = normalize_pixel(r, g, b) 
+            new_img.putpixel((x, y), (_r, _g, _b)) 
+    new_img.save(output, "PNG", optimize=True) 
 
 
 
