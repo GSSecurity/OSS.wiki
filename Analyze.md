@@ -145,13 +145,12 @@ def normalize(path, output):
             new_img.putpixel((x, y), (_r, _g, _b)) 
     new_img.save(output, "PNG", optimize=True) 
 
-
-
+```
 
 
 - SECTOR 4 : MODIFY
 
-
+```python
 modify
 
 def modify_pixel(r, g, b): // rgb 형태로 매핑하는 과정을 수행
@@ -163,7 +162,8 @@ def modify_pixel(r, g, b): // rgb 형태로 매핑하는 과정을 수행
     :return: (int, int, int)
     """
     return map(_modify, [r, g, b])
-
+```
+```python
 
 def is_modify_pixel(r, g, b):
     """
@@ -174,7 +174,9 @@ def is_modify_pixel(r, g, b):
     """                                          //DIST DEFINE = 8 
     return r % DIST == g % DIST == b % DIST == 1 //수정된 파일은 나머지 값이 무조건 1이 나옴
 
+```
 
+```python
 def _modify(i):
     if i >= 128:
         for x in xrange(DIST + 1):
@@ -188,7 +190,7 @@ def _modify(i):
             i += 1
     raise ValueError
 
-
+```
 
 
 
@@ -196,7 +198,7 @@ def _modify(i):
 - SECTOR 5 : HIDE TEXT
 
 
-hide text
+```python
 
 def hide_text(path, text):
     """
@@ -235,7 +237,7 @@ def to_hex(s):
 def to_str(s):
     return s.decode("hex")
 
-
+```
 
 
 
@@ -246,7 +248,7 @@ def to_str(s):
 
 width, height에 대한 for문 for 문을 돌면서 카운트값이 0 ~ 15까지 돌음. 16픽셀이 half byte를 표현 (0x0~0xF). 16픽셀중 한놈만 수정된놈.같은 height의 이미지 한줄을 다 읽으면서 값을 half byte 를 계속 저장함. 한줄을 다 읽으면 result를 strjoin 해서 hexstring 으로 만들고, 그것을 to_str 을 이용해 실제 텍스트로 변환함.
 수정된 픽셀이면 result 에 현재 카운터값을 저장.
-
+```python
 read_text / class
 
 def read_text(path):
