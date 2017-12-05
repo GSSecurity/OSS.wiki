@@ -2,6 +2,10 @@
 
 - SECTOR 1 : MAIN
 
+옵션값이 -e면 class의 encode를 실행
+옵션값이 -d면 class의 decode를 실행
+
+
 ```python
 # -*- coding: utf-8 -*-
 from __future__ import absolute_import, unicode_literals
