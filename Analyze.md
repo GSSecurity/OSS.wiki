@@ -207,6 +207,7 @@ def _modify(i):
 
 - SECTOR 5 : HIDE TEXT
 
+16진수 형태로 변환된 값을 RGB 형태로 매핑과정을 거쳐 변환할 파일에 저장
 
 ```python
 
@@ -221,19 +222,19 @@ def hide_text(path, text):
     # convert text to hex for write
     write_param = []
     _base = 0
-    for _ in to_hex(text):     //16진수 형태로 변환
+    for _ in to_hex(text):     
         write_param.append(int(_, 16) + _base) 
         _base += 16
 
     # hide hex-text to image
-    img = Image.open(path).   //normalize에서 만든 변환될 파일 불러옴
+    img = Image.open(path).   
     counter = 0
     for y in range(img.size[1]):
         for x in range(img.size[0]):
             if counter in write_param:
                 r, g, b = img.getpixel((x, y))
-                r, g, b = modify_pixel(r, g, b) // rgb 형태로 매핑
-                img.putpixel((x, y), (r, g, b)) // 값을 변환될 파일에 저장
+                r, g, b = modify_pixel(r, g, b) 
+                img.putpixel((x, y), (r, g, b)) 
             counter += 1
 
     # save
