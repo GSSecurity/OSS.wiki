@@ -16,6 +16,6 @@
 
 - [x] 웹 개발
 
-~~- [ ] Checksum(ValueError : too many values to unpack 으로 인한 작업 중단~~
+~~-[ ] Checksum(ValueError : too many values to unpack 으로 인한 작업 중단~~
 
 - [ ] 다중 인코딩 처리
