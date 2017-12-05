@@ -2,7 +2,7 @@
 
 - SECTOR 1 : MAIN
 
-옵션값이 -e면 class의 encode를 실행,
+옵션값이 -e면 class의 encode를 실행
 옵션값이 -d면 class의 decode를 실행
 
 
