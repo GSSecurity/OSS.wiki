@@ -1,9 +1,8 @@
-```python
+
 
 - SECTOR 1 : MAIN
 
-main
-
+```python
 # -*- coding: utf-8 -*-
 from __future__ import absolute_import, unicode_literals
 
@@ -45,11 +44,11 @@ def print_help_text():
 
 if __name__ == "__main__":
     main()
+'''
 
 
 
-
-
+```python
 - SECTOR 2 : CLASS
 
 class Steganography(object):
