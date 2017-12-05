@@ -165,11 +165,13 @@ def modify_pixel(r, g, b):
     """
     return map(_modify, [r, g, b])
 ```
-```python
-
 핵심은 이부분, (r%DIST) == (g%DIST) == (b%DIST) == 1.
 r채널 모듈러 8, g채널 모듈러 8, b채널 모듈러8 한 값이 모두 1이어야 True.
 즉, 수정된 픽셀은 모두 8로 나눴을 때 나머지가 1인 특징이있음.
+
+```python
+
+
 
 def is_modify_pixel(r, g, b):
     """
