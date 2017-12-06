@@ -14,6 +14,7 @@
 - Secret Code 구현
 - sha256->secretKey 인크립트 후 비교과정을 거친 결과출력 구현
 - 위키 analyze 원본 코드 분석 및 주석 달기
+- README.md 파일 수정 및 코드상의 오타 검출
 
 @34t3rnull
 - 스테가노그래피 user-agent 및 ip, plain-text를 db에 기록
