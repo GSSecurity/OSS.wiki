@@ -12,10 +12,10 @@
 
 - [x] 웹 개발
 
+- [X] Checksum
+
 ~~-[ ] 스테가노그래피 user-agent 및 ip, plain-text를 db에 기록~~
 
 ~~-[ ] cmp를 이용하여 바이너리 비교를 한 뒤 hexview 나타내기(바이트 변조라서 그런지 hexview로 나타내긴 힘듦)~~
-
-- [X] Checksum
 
 ~~-[ ] 다중 인코딩 처리~~
