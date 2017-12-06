@@ -4,10 +4,7 @@
 
 3. 지원하지 않는 확장자 예외 처리
 
-4. Secret Key 구현
-- Secret Key 입력받기
-- Secret Key 암호화(sha256)
-- 비교 과정 후 결과 출력
+4. Secret Key(암호화 및 비교)
 
 5. 스테가노그래피 user-agent 및 ip, plain-text를 db에 기록
 
