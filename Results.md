@@ -1,6 +1,6 @@
 ## branch
 
-![](/Users/pwnwiz/Desktop/branch.png)
+![](http://cfile9.uf.tistory.com/image/997607335A28110B14FD4B)
 
 
 ## status
