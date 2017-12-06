@@ -14,12 +14,13 @@
 
 - 류민수(16) [팀장] : @merrym4n
 
-- 이승진(13) : @devilzCough
+- 김영수(16) : @34t3rnull
 
 - 신지호(14) : @pwnWiz
 
-- 김영수(16) : @34t3rnull
+- 이승진(13) : @devilzCough
 
 - 이재일(15) : @githubrat
 
 - 이태수(14) : @ltshub
+
