@@ -6,7 +6,6 @@
 
 @devilzCough
 - 코드 코멘트 및 코드 정리
-- 문서 수정 및 개선
 - CheckSum
 - 코드 테스팅 및 오류 검출  
 
@@ -22,7 +21,7 @@
 - 파일(인코딩 전, 후) 사이즈 비교 나타냄
 - Django와 steganography.py 파일 연동작업
 
-@githubrat
+@githubrat 👍 
 - 웹 개발(Django)
 - 원본 코드 분석 및 이슈 해결
 - steganography 라이브러리 연결 문제 해결
