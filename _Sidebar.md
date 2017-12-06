@@ -13,3 +13,4 @@
 
 ## 3. Outro
 - [Results](https://github.com/GSSecurity/OSS/wiki/Results)
+- [Output](https://github.com/GSSecurity/OSS/wiki/Output)
