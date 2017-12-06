@@ -6,7 +6,7 @@
 
 @devilzCough
 - 코드 코멘트 및 코드 정리
-- CheckSum
+- CheckSum 구현 및 개선
 - 코드 테스팅 및 오류 검출  
 
 @pwnWiz
