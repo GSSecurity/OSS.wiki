@@ -170,8 +170,6 @@ r채널 모듈러 8, g채널 모듈러 8, b채널 모듈러8 한 값이 모두 1
 
 ```python
 
-
-
 def is_modify_pixel(r, g, b):
     """
     :param r: int
